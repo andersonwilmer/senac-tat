@@ -1,6 +1,6 @@
 /*
-DATA: 09, 16 e 25 de novembro de 2026
-Este código está relacionado com "15-Agenda-DAO-Cadastro.md", "16-Agenda-Relatorios.md" e "17-Agenda-Busca-Edição.md".
+DATA: 09, 16, 25 e 27 de novembro de 2026
+Este código está relacionado com "15-Agenda-DAO-Cadastro.md", "16-Agenda-Relatorios.md", "17-Agenda-Busca-Edição.md" e "18-Agenda-Exclusão-Publicação.md".
 Java
 */
 
@@ -108,6 +108,23 @@ public class ContatoDAO {
         }
     }
     //Fim CRUD Update ========
+
+    //CRUD Delete ===========
+    public boolean excluir(int idContato) throws SQLException {
+        String sql = "delete from contato where idContato = ?";
+        //Instanciando(criando) o objeto fabrica
+        ConnectionFactory fabrica = new ConnectionFactory();
+        //Executando JDBC Connection (abrir a conexão com o banco)
+        //Executando também o JDBC PreparedStatement (preparar o comando substituindo a ? pelo idContato)
+        try (Connection con = fabrica.conectar();
+             PreparedStatement comando = con.prepareStatement(sql)) {
+            //substituição do ? pelo idContato que veio do form(view)
+            comando.setInt(1, idContato);
+            //executa o comando se valor maior que 0(se existir idContato)
+            return comando.executeUpdate() > 0;
+        }
+    }
+    //Fim CRUD Delete =======
 
     //Relatório de contatos
     //Método com retorno do array (vetor) de contatos

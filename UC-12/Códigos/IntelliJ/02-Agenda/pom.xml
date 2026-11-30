@@ -1,6 +1,6 @@
 <!--
   DATA: 19, 20 e 27 de outubro de 2026
-  Este código está relacionado com "11-Java-Maven-MVC.md", "12-Java-Agenda-Codigo.md" e "14-Agenda-Conexao-MySQL.md"
+  Este código está relacionado com "11-Java-Maven-MVC.md", "12-Java-Agenda-Codigo.md", "14-Agenda-Conexao-MySQL.md" e "18-Agenda-Exclusão-Publicação.md"
   .xml
 -->
 
@@ -37,6 +37,40 @@
             <version>8.4.0</version>
             <scope>compile</scope>
         </dependency>
+
+        <!-- Source: https://mvnrepository.com/artifact/com.intellij/forms_rt -->
+        <dependency>
+            <groupId>com.intellij</groupId>
+            <artifactId>forms_rt</artifactId>
+            <version>7.0.3</version>
+            <scope>compile</scope>
+        </dependency>
     </dependencies>
+
+    <!-- Build (distribuição do projeto) -->
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.6.2</version>
+                <executions>
+                    <execution>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>shade</goal>
+                        </goals>
+                        <configuration>
+                            <transformers>
+                                <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+                                    <mainClass>Main</mainClass>
+                                </transformer>
+                            </transformers>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
 
 </project>

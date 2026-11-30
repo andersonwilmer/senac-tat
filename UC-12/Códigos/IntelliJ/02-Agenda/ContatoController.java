@@ -1,4 +1,3 @@
-
 /*
 DATA: 09, 16, 25 e 27 de novembro de 2026
 Este código está relacionado com "15-Agenda-DAO-Cadastro.md", "16-Agenda-Relatorios.md", "17-Agenda-Busca-Edição.md" e "18-Agenda-Exclusão-Publicação.md"

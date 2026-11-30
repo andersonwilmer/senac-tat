@@ -158,6 +158,8 @@ private void buscarContato() {
 - `catch (IllegalArgumentException e)`: trata erros de validação, como tentar buscar com o campo de nome vazio.
 - `catch (SQLException e)`: trata possíveis erros relacionados ao banco de dados.
 
+![Resultado da busca de contato](Imagens/25-buscar-contato.png)
+
 Dentro do construtor também foi configurado o botão Buscar como botão padrão da janela, antes da configuração da mãozinha:
 
 ```java

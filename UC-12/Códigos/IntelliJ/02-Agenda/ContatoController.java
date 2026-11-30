@@ -1,7 +1,7 @@
 
 /*
-DATA: 09, 16 e 25 de novembro de 2026
-Este código está relacionado com "15-Agenda-DAO-Cadastro.md", "16-Agenda-Relatorios.md" e "17-Agenda-Busca-Edição.md"
+DATA: 09, 16, 25 e 27 de novembro de 2026
+Este código está relacionado com "15-Agenda-DAO-Cadastro.md", "16-Agenda-Relatorios.md", "17-Agenda-Busca-Edição.md" e "18-Agenda-Exclusão-Publicação.md"
 Java
 */
 
@@ -59,6 +59,16 @@ public class ContatoController {
         return contatoDAO.editar(contato);
     }
     //Fim CRUD Update ========
+
+    //CRUD Delete ===========
+    public boolean excluir(int idContato) throws SQLException {
+        //se o usuário não buscou antes o contato e não tem o idContato
+        if (idContato <= 0) {
+            throw new IllegalArgumentException("Busque um contato antes de excluir");
+        }
+        return contatoDAO.excluir(idContato);
+    }
+    //Fim CRUD Delete =======
 
     //Função para validar os dados do contato (adicionar e editar)
     //OBS: contato é o objeto

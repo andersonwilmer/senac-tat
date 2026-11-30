@@ -169,7 +169,7 @@ Após finalizar as operações CRUD, começamos a preparar o projeto Agenda para
 
 No IntelliJ IDEA, acessamos:
 
-`Settings > Editor > GUI Designer`
+`Settings → Editor → GUI Designer`
 
 Na opção **Generate GUI into**, alteramos de:
 
@@ -269,12 +269,10 @@ Após a execução, os arquivos gerados ficam disponíveis na pasta `target` do 
 
 ### 5. Distribuindo o projeto
 
-Após executar as etapas do Maven, acessamos a pasta `target`, onde foi gerado o pacote:
+Após executar as etapas do Maven, acessamos a pasta `target`, onde foi gerado o pacote: `Agenda-1.0-SNAPSHOT`
 
-`agenda 1.0-snapshot`
+![Arquivos gerados pelo Maven na pasta target](Imagens/26-pacote-target.png)
 
-Esse pacote já pode ser distribuído. Porém, é importante não esquecer de incluir também o arquivo de configuração que fica na pasta do usuário:
-
-`Agenda - config db.properties`
+Esse pacote já pode ser distribuído. Porém, é importante não esquecer de incluir também a pasta `Agenda`, localizada na conta do usuário, que contém o arquivo de configuração `config/db.properties`.
 
 **Observação:** o professor também mencionou pesquisar sobre o **JPackage**, ferramenta do Java que permite criar pacotes de distribuição e instaladores, como alternativa ao Inno Setup.

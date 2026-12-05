@@ -171,7 +171,7 @@ foreground: RGB (255, 255, 255).
 
 ### Painel pnlButton
 
-**Botão Adicionar (btnAdicionar)**
+**Botão Adicionar (btnAdicionar)**  
 background: RGB (13, 110, 253).  
 font: Bold.
 
